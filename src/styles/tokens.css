@@ -1,0 +1,77 @@
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: Cobalt (2/3, seed sensorin-local-browser-dlp-b4c2·da42da10·2026-12-13·r0) · scope: app · v2.0.0 */
+/* Critique: Restrained light-paper technical register with electric cobalt primary keycaps and graphite inspector wells; zero external font requests for MV3 local compliance. */
+
+:root {
+  /* Paper & Neutrals (hue 250-262) */
+  --color-paper: oklch(98.6% 0.005 250);
+  --color-paper-2: oklch(96.2% 0.008 252);
+  --color-paper-3: oklch(93% 0.011 252);
+  --color-ink: oklch(21% 0.028 262);
+  --color-ink-2: oklch(36% 0.022 260);
+  --color-muted: oklch(50% 0.018 258);
+  --color-rule: oklch(90% 0.009 252);
+  --color-rule-2: oklch(83% 0.012 252);
+
+  /* Graphite (Image Inspector, Redaction Preview, Masked Secret Readouts) */
+  --color-graphite: oklch(21% 0.024 262);
+  --color-graphite-2: oklch(26.5% 0.026 262);
+  --color-graphite-ink: oklch(93% 0.010 250);
+  --color-graphite-muted: oklch(69% 0.022 256);
+
+  /* Primary Signal (Electric Cobalt — max <5% area per screen) */
+  --color-accent: oklch(52% 0.19 258);
+  --color-accent-2: oklch(76% 0.13 254);
+  --color-accent-wash: oklch(95% 0.028 256);
+  --color-accent-ink: oklch(98.6% 0.005 250);
+  --color-focus: oklch(52% 0.19 258);
+  --color-accent-deep: oklch(43% 0.20 262);
+  --color-accent-edge: oklch(39% 0.16 260);
+
+  /* Semantic Status (Severity & Enforcement — restrained, high contrast >= 4.5:1) */
+  --color-danger: oklch(52% 0.18 24);
+  --color-danger-wash: oklch(96% 0.025 24);
+  --color-danger-edge: oklch(42% 0.16 24);
+  --color-warning: oklch(55% 0.16 76);
+  --color-warning-wash: oklch(96% 0.055 86);
+  --color-safe: oklch(48% 0.13 155);
+  --color-safe-wash: oklch(96% 0.025 155);
+
+  /* Keycap Controls */
+  --color-key-face: oklch(99.4% 0.003 250);
+  --color-key-edge: oklch(80% 0.016 254);
+
+  /* Typography (Self-Hosted / Local Fallbacks — ZERO external CDN requests in MV3) */
+  --font-display: "Familjen Grotesk", system-ui, -apple-system, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-outlier: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Fixed App Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 0.9375rem;
+  --text-base: 1rem;
+  --text-lg: 1.1875rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+
+  /* Geometry, Hairlines & Depth */
+  --radius-card: 8px;
+  --radius-input: 6px;
+  --radius-pill: 999px;
+  --cut: 8px;
+  --cut-l: 16px;
+  --rule-hair: 1px;
+  --shadow-card: 0 1px 2px oklch(21% 0.028 262 / 0.06);
+  --shadow-key: 0 3px 0 0 var(--color-key-edge), 0 6px 8px -4px oklch(21% 0.028 262 / 0.28), inset 0 1px 0 oklch(100% 0 0 / 0.9);
+  --shadow-key-accent: 0 3px 0 0 var(--color-accent-edge), 0 6px 8px -4px oklch(30% 0.12 260 / 0.45), inset 0 1px 0 oklch(100% 0 0 / 0.22);
+  --shadow-key-press: inset 0 1px 2px oklch(21% 0.028 262 / 0.14);
+
+  /* Motion */
+  --dur-micro: 120ms;
+  --dur-short: 200ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Tracking & Weight */
+  --tracking-display: -0.028em;
+  --display-weight: 600;
+}

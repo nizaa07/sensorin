@@ -1,0 +1,45 @@
+{
+  "name": "sensorin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deteksi & sensor otomatis NIK, KK, kredensial, dan data sensitif pada screenshot secara lokal di browser.",
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "dev:firefox": "wxt -b firefox",
+    "build": "wxt build",
+    "zip": "wxt zip",
+    "postinstall": "wxt prepare",
+    "typecheck": "vue-tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@fontsource/familjen-grotesk": "^5.3.1",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@scure/bip39": "^2.5.0",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "@tesseract.js-data/ind": "^1.0.0",
+    "@webext-core/messaging": "^4.0.2",
+    "idb": "^8.0.4",
+    "onnxruntime-web": "^1.31.1",
+    "ppu-paddle-ocr": "^6.11.0",
+    "tesseract.js": "^7.0.0",
+    "vue": "^3.5.47",
+    "zod": "^4.6.7",
+    "zxing-wasm": "^3.1.9"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.12",
+    "@wxt-dev/module-vue": "^1.0.3",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.1",
+    "wxt": "^0.21.5"
+  }
+}
